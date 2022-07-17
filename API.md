@@ -1,5 +1,3 @@
-# CVE.js API
-
 Once a handle is established, CVE services may be requested on behalf of the active user by calling the apppropriate API methods.
 
 Each method returns a Promise resolving to the API return value upon success.
