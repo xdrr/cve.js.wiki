@@ -2,6 +2,4 @@
 
 Welcome to the CVE.js project.
 
-## Pages
-
-* [[API]]
+Navigate on the right to learn more about using and developing for the CVE.js.
